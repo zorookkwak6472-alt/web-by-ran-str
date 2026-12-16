@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAN FS GACR</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #07150c;
+      color: white;
+    }
+
+    header {
+      background: #0b3d20;
+      padding: 25px 15px;
+      text-align: center;
+      border-bottom: 3px solid #22c55e;
+    }
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Halaman Interaktif</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+
+    .box {
+      max-width: 450px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 20px<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAN FS GACR</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #07150c;
+      color: white;
+    }
+
+    header {
+      background: #0b3d20;
+      padding: 25px 15px;
+      text-align: center;
+      border-bottom: 3px solid #22c55e;
+    }
+
+    header h1 {
+      color: #4ade80;
+      font-size: 32px;
+    }
+
+    header p {
+      margin-top: 8px;
+      color: #d1fae5;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 35px auto;
+      padding: 20px;
+    }
+
+    .hero {
+      background: #102b19;
+      border: 1px solid #166534;
+      border-radius: 15px;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      color: #4ade80;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      font-size: 27px;
+      color: #86efac;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+
+    .services {
+      margin-top: 25px;
+      background: #102b19;
+      padding: 25px;
+      border-radius: 15px;
+    }
+
+    .services h2 {
+      color: #4ade80;
+      margin-bottom: 15px;
+    }
+
+    .service-box {
+      background: #174426;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #22c55e;
+      color: #052e16;
+      padding: 14px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .button:hover {
+      background: #86efac;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #9ca3af;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>RAN FS GACR</h1>
+    <p>Pelayanan cepat, mudah, dan terpercaya!</p>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h2>SELAMAT DATANG DI RAN FS GACR</h2>
+      <p>Tempat pemesanan layanan dengan harga terjangkau.</p>
+
+      <div class="price">
+        MULAI Rp2.000
+      </div>
+
+      <a class="button"
+         href="https://wa.me/6285727448486?text=Halo%20RAN%20FS%20GACR,%20saya%20ingin%20memesan."
+         target="_blank">
+        PESAN SEKARANG
+      </a>
+    </section>
+
+    <section class="services">
+      <h2>DAFTAR LAYANAN</h2>
+
+      <div class="service-box">
+        <h3>📦 Layanan 1</h3>
+        <p>Hubungi admin untuk informasi layanan dan harga.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>📦 Layanan 2</h3>
+        <p>Tanyakan ketersediaan layanan melalui WhatsApp.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>📦 Layanan 3</h3>
+        <p>Harga mulai dari Rp2.000.</p>
+      </div>
+
+      <a class="button"
+         href="https://wa.me/6285727448486"
+         target="_blank">
+        HUBUNGI ADMIN
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 RAN FS GACR. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
+      background: white;
+      box-shadow: 
